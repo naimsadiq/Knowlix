@@ -1,0 +1,82 @@
+[
+  {
+    "id": 101,
+    "reviewText": "Niharika Ma'am's classes were truly excellent. As a photography student, I learned the basics of **portrait retouching** very easily. The **skin smoothing** and **color correction** tips have been very useful in my work.",
+    "studentName": "Adnan Karim",
+    "studentRole": "Student",
+    "studentImage": "https://i.postimg.cc/fT2zkH4W/Adnan-Karim.jpg",
+    "rating": 5.0
+  },
+  {
+    "id": 102,
+    "reviewText": "I wanted to make fast-paced videos for social media. Learning **rapid cutting** and **dynamic transitions** in this course has significantly increased my workflow speed. Raiyan Sir's examples were very practical.",
+    "studentName": "Lubna Akter",
+    "studentRole": "Student",
+    "studentImage": "https://i.postimg.cc/bNCyd6Xc/lubna-akter.jpg",
+    "rating": 4.5
+  },
+  {
+    "id": 103,
+    "reviewText": "Fahim Sir's expertise is unmatched! The lessons on **professional colour grading** within **DaVinci Resolve**, especially using the colour wheels and scopes, transformed my ability to create cinematic looks.",
+    "studentName": "Rahim Hossain",
+    "studentRole": "Student",
+    "studentImage": "https://i.postimg.cc/15Cm4Wx5/rahim-hossain.jpg",
+    "rating": 5.0
+  },
+  {
+    "id": 104,
+    "reviewText": "This course on **Lightroom Classic** was a game-changer for my photography business. Clear explanations on **batch editing** and developing an **efficient workflow** helped me process hundreds of photos faster.",
+    "studentName": "Fatema Begum",
+    "studentRole": "Student",
+    "studentImage": "https://i.postimg.cc/ZK7b0fkk/fatema-begum.jpg",
+    "rating": 4.8
+  },
+  {
+    "id": 105,
+    "reviewText": "Loved the **animation principles** taught here. From **keyframe animation** to **designing lower-thirds**, everything was broken down simply. My motion graphics now look professional!",
+    "studentName": "Samiul Islam",
+    "studentRole": "Student",
+    "studentImage": "https://i.postimg.cc/pLm2jDxN/samiul-islam.jpg",
+    "rating": 4.7
+  },
+  {
+    "id": 106,
+    "reviewText": "The course on **GIMP** was packed with actionable insights. Learning to use **layers, masks, and selection tools** in free software has boosted my freelance photo manipulation gigs already.",
+    "studentName": "Nusrat Jahan",
+    "studentRole": "Student",
+    "studentImage": "https://i.postimg.cc/qMbJgmfH/nusrat-jahan.jpg",
+    "rating": 5.0
+  },
+  {
+    "id": 107,
+    "reviewText": "This **Figma** course on asset preparation was explained so well. **Optimizing and exporting visual assets** for UI/UX designs was my favorite section—now my design workflow is seamless.",
+    "studentName": "Karim Ahmed",
+    "studentRole": "Student",
+    "studentImage": "https://i.postimg.cc/BnjqFxs9/karim-ahmed.jpg",
+    "rating": 4.9
+  },
+  {
+    "id": 108,
+    "reviewText": "The **Mobile Video Editing** course was beginner-friendly yet deep. Learning to use **CapCut/Kinemaster** for vlogging—I've published my first professional-looking video successfully directly from my phone.",
+    "studentName": "Shamima Akter",
+    "studentRole": "Student",
+    "studentImage": "https://i.postimg.cc/WbWNt9RT/samima-akter.jpg",
+    "rating": 4.6
+  },
+  {
+    "id": 109,
+    "reviewText": "The **Colour Grading Masterclass** sped up my editing process. Learning to use scopes and achieve **aesthetic consistency** across all my shots is gold—my video projects are thriving now.",
+    "studentName": "Tanjil Rahman",
+    "studentRole": "Student",
+    "studentImage": "https://i.postimg.cc/qMbJgmfv/tanjil-rahman.webp",
+    "rating": 5.0
+  },
+  {
+    "id": 110,
+    "reviewText": "The **Blender 3D Modeling** course inspired my creativity. Navigating the interface and applying **textures and materials**—I've created my first 3D render right after finishing.",
+    "studentName": "Riya Sen",
+    "studentRole": "Student",
+    "studentImage": "https://i.postimg.cc/kX1JDjrd/riya-sen-3.jpg",
+    "rating": 4.4
+  }
+]
